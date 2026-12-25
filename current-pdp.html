@@ -1,0 +1,1736 @@
+<!doctype html>
+<html class="js" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dose by Mindhoney® — Current PDP (Product Info Only)</title>
+
+  <!-- Original Theme Stylesheets -->
+  <link href="https://mindhoney.co/cdn/shop/t/58/assets/theme.css?v=54245642032844506601746601789" rel="stylesheet" type="text/css" media="all">
+  <link href="https://mindhoney.co/cdn/shop/t/58/assets/product-section.css?v=181895326207370335441746601769" rel="stylesheet" type="text/css" media="all">
+
+  <!-- Original Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Blinker:wght@100;200;300;400;600;700;800;900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <!-- Extracted PDP Styles from source-code.html -->
+  <style>
+    :root {
+      --typeHeaderPrimary: Chivo;
+      --typeHeaderFallback: sans-serif;
+      --typeHeaderSize: 34px;
+      --typeHeaderWeight: 700;
+      --typeHeaderLineHeight: 1.2;
+      --typeHeaderSpacing: 0.05em;
+
+      --typeBasePrimary: "Instrument Sans";
+      --typeBaseFallback: sans-serif;
+      --typeBaseSize: 16px;
+      --typeBaseWeight: 400;
+      --typeBaseLineHeight: 1.6;
+      --typeBaseSpacing: 0.025em;
+
+      --font-heading: "Blinker", sans-serif;
+      --font-body: "Prompt", sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      background: #fff;
+      padding-bottom: 100px;
+    }
+
+    body, input, p, select, textarea, .rte {
+      font-family: var(--font-body);
+      letter-spacing: 0px;
+      color: #151515;
+    }
+
+    .h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-heading);
+      letter-spacing: 0px;
+      color: #151515;
+      margin: 0px;
+    }
+
+    h1, .h1 {
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 57.6px;
+    }
+
+    h2, .h2 {
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 43.2px;
+    }
+
+    .rte {
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 28px;
+      color: #151515;
+    }
+
+    .rte > *,
+    .rte > div > * {
+      font-size: inherit;
+      color: inherit;
+      line-height: inherit;
+    }
+
+    .hide {
+      display: none !important;
+    }
+
+    .page-width {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+
+    .button {
+      background: #151515;
+      font-family: var(--font-heading);
+      font-size: 20px;
+      font-weight: 600;
+      text-align: center;
+      border-radius: 10px;
+      border: none;
+      height: 52px;
+      padding: 10px 50px;
+      color: #fff;
+      display: inline-block;
+      line-height: 30px;
+      text-transform: capitalize;
+      transition: background 300ms, color 300ms;
+      min-width: 250px;
+      cursor: pointer;
+    }
+
+    .button:hover {
+      background: #FF7126;
+      color: #151515;
+    }
+
+    .button.btn--loading {
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    /* Main Product Layout */
+    .NW-Featured-Product .page-content {
+      padding: 0px;
+    }
+
+    .NW-Featured-Product .grid {
+      margin: 0px;
+      display: flex;
+      column-gap: 44px;
+      flex-wrap: wrap;
+      align-items: flex-start;
+    }
+
+    .NW-Featured-Product .grid .grid__item {
+      padding: 0px;
+      position: relative;
+      top: auto;
+      width: calc(50% - 22px);
+      float: unset;
+    }
+
+    .NW-Featured-Product .product-single__meta {
+      padding: 0px;
+    }
+
+    .NW-Featured-Product {
+      padding-bottom: 100px;
+    }
+
+    .NW-Main-Product {
+      position: relative;
+      background: #fff;
+      padding: 80px 0px;
+    }
+
+    .NW-Main-Product .product-single__meta {
+      padding-top: 0px;
+    }
+
+    .NW-Featured-Product .product-block.product-block--header {
+      display: none;
+    }
+
+    .NW-Featured-Product .product-single__meta {
+      padding-top: 15px;
+      max-width: 540px;
+    }
+
+    /* Gallery / Slideshow */
+    .product__photos.product__photos--below {
+      position: relative;
+    }
+
+    .product-slideshow {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      border-radius: 8px;
+      background: #f7f7f7;
+    }
+
+    .NW-Main-Product .product-slideshow .product-main-slide {
+      display: none !important;
+      width: 100%;
+    }
+
+    .NW-Main-Product .product-slideshow .product-main-slide.is-active {
+      display: block !important;
+    }
+
+    .NW-Featured-Product .product__main-photos .image-wrap {
+      border-radius: 8px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-main-slide .image-wrap img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .NW-Featured-Product .product__thumbs {
+      position: unset;
+      margin-top: 16px;
+    }
+
+    .product__thumbs--scroller {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+    }
+
+    .product__thumbs--scroller::-webkit-scrollbar {
+      display: none;
+    }
+
+    .NW-Featured-Product .product__thumbs--scroller .product__thumb-item {
+      width: 112px;
+      flex: 0 0 112px;
+      max-width: unset;
+    }
+
+    .product__thumb-item .image-wrap {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .product__thumb-item .image-wrap img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .NW-Featured-Product .product__photos a {
+      display: block;
+      position: absolute;
+      inset: 0;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .NW-Featured-Product .product__photos a::before {
+      display: none !important;
+    }
+
+    .product__photos .product__thumb-item a {
+      border: 1px solid transparent;
+      transition: border-color 180ms ease;
+    }
+
+    .product__photos .product__thumb-item a.is-active {
+      border-color: #000000;
+    }
+
+    .NW-Featured-Product .product__thumbs .product__thumb-arrow {
+      position: absolute;
+      width: 28px;
+      height: 28px;
+      top: calc(50% - 70px);
+      transform: translateY(-50%);
+      background: unset;
+      background-repeat: no-repeat;
+      background-size: contain;
+      background-position: center;
+      border: none;
+      cursor: pointer;
+      z-index: 3;
+      padding: 0;
+    }
+
+    .NW-Featured-Product .product__thumbs .product__thumb-arrow svg {
+      display: none;
+    }
+
+    .NW-Featured-Product .product__thumbs .product__thumb-arrow.product__thumb-arrow--prev {
+      left: 16px;
+      background-image: url('https://mindhoney.co/cdn/shop/t/58/assets/prev-arrow.svg?v=23665587840010077211746601768');
+    }
+
+    .NW-Featured-Product .product__thumbs .product__thumb-arrow.product__thumb-arrow--next {
+      right: 16px;
+      background-image: url('https://mindhoney.co/cdn/shop/t/58/assets/next-arrow.svg?v=101706316621321766851746601765');
+    }
+
+    .NW-Featured-Product .product__thumbs .product__thumb-arrow.hide {
+      display: block !important;
+      opacity: 0.5;
+    }
+
+    .product__photo-dots {
+      display: none;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .product__photo-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      border: none;
+      padding: 0;
+      background: #d0d0d0;
+      cursor: pointer;
+    }
+
+    .product__photo-dot.is-active {
+      background: #151515;
+    }
+
+    /* Rating & Meta */
+    .featured-product-rating .yotpo .yotpo-bottomline .yotpo-icon-star,
+    .featured-product-rating .yotpo .yotpo-bottomline .yotpo-icon-half-star,
+    .featured-product-rating .yotpo .yotpo-bottomline .yotpo-icon-empty-star {
+      color: #FFCB11;
+    }
+
+    .featured-product-rating .yotpo-bottomline {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .yotpo-stars {
+      display: inline-flex;
+      gap: 2px;
+      color: #FF7126;
+      font-size: 16px;
+      line-height: 1;
+    }
+
+    .featured-product-rating .text-m {
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 13px;
+      text-align: left;
+      color: #151515;
+      text-decoration: none;
+    }
+
+    .product-block--sales-point {
+      margin-top: 10px;
+    }
+
+    .sales-points {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .sales-point .icon-and-text {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: #151515;
+    }
+
+    .sales-point .icon-circle-checkmark {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    .featured-product-title {
+      margin-top: 10px;
+    }
+
+    .featured-product-shortdescription {
+      margin-top: 6px;
+    }
+
+    .featured-product-shortdescription .rte p {
+      margin: 0;
+    }
+
+    .NW-Main-Product .featured-product-shortdescription .rte {
+      font-size: 20px;
+      line-height: 27px;
+      font-weight: 400;
+    }
+
+    .p-info-list {
+      margin-top: 20px;
+    }
+
+    .p-info-list .rte {
+      font-size: 18px;
+      line-height: 21px;
+      font-weight: 600;
+      font-family: var(--font-heading);
+    }
+
+    .p-info-list .rte ul {
+      list-style-type: none;
+      margin: 0px;
+      padding: 0px;
+      column-gap: 10px;
+      row-gap: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      max-width: 350px;
+    }
+
+    .p-info-list .rte ul li {
+      position: relative;
+      padding-left: 35px;
+      width: 165px;
+    }
+
+    .p-info-list .rte ul li::before {
+      content: '';
+      position: absolute;
+      background-image: url('https://mindhoney.co/cdn/shop/t/58/assets/orange_arrow.png?v=135819342874068424551746601766');
+      width: 25px;
+      height: 11px;
+      left: 0px;
+      background-repeat: no-repeat;
+      background-size: cover;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    /* Variant Selector */
+    #form-variants {
+      margin-top: 28px;
+      margin-bottom: 24px;
+    }
+
+    .NW-Featured-Product .variant__label {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 19.2px;
+      text-align: left;
+      letter-spacing: 0px;
+      text-transform: capitalize;
+      margin-bottom: 20px;
+      color: #151515;
+    }
+
+    .NW-Featured-Product .variant__label::after {
+      content: ':';
+    }
+
+    .NW-Featured-Product .variant-input-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      border: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .NW-Featured-Product .variant-input-wrap .variant-input {
+      width: calc(33.33% - 24px * 2 / 3);
+      position: relative;
+    }
+
+    .NW-Featured-Product .variant-input-wrap .variant-input input[type="radio"] {
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
+      pointer-events: none;
+    }
+
+    .NW-Featured-Product .variant-input-wrap .variant-input label {
+      position: relative;
+      padding: 10px 10px !important;
+      height: 164px;
+      border-radius: 6px;
+      box-shadow: unset !important;
+      border: 1px solid #00000033;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0px;
+      flex-wrap: nowrap;
+      cursor: pointer;
+      background: #fff;
+      transition: border-color 180ms ease, background 180ms ease;
+    }
+
+    .NW-Main-Product .variant-input-wrap .variant-input label {
+      padding: 14px 10px !important;
+      justify-content: flex-end;
+    }
+
+    .NW-Featured-Product .variant-input-wrap .variant-input input:checked + label {
+      border-color: #000;
+      background: #F2F2F2;
+    }
+
+    .cp-option-image {
+      width: 100%;
+    }
+
+    .cp-option-image img {
+      height: 54px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .cp-option-title {
+      font-family: var(--font-heading);
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 19px;
+      text-align: center;
+      color: #4E4E4E;
+      letter-spacing: 0px;
+      margin-top: 12px;
+    }
+
+    .NW-Featured-Product .variant-input-wrap .variant-input input:checked + label .cp-option-title {
+      color: #151515;
+    }
+
+    .cp-option-price {
+      font-family: var(--font-heading);
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 19px;
+      margin-top: 6px;
+      color: #151515;
+    }
+
+    .cp-option-discount {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.1;
+      text-align: center;
+      color: #fff;
+      font-family: var(--font-body);
+      background: #FF7126;
+      border-radius: 2px;
+      letter-spacing: 0px;
+      padding: 5px 10px;
+      white-space: nowrap;
+    }
+
+    /* Purchase Options — exact 2-column Skio cards matching live Mindhoney PDP */
+    .skio-plan-picker-ui {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 8px;
+      margin-bottom: 18px;
+    }
+
+    .skio-group-container {
+      position: relative;
+      border: 1px solid #d0d0d0;
+      border-radius: 2px;
+      background: #fff;
+      cursor: pointer;
+      transition: border-color 180ms ease, box-shadow 180ms ease;
+    }
+
+    .skio-group-container--selected {
+      border: 2px solid #151515;
+      background: #fff;
+    }
+
+    .skio-group-label {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px 12px 14px;
+      cursor: pointer;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+    }
+
+    .skio-radio-input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .skio-save-badge {
+      position: absolute;
+      top: -11px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #151515;
+      color: #fff;
+      font-family: var(--font-heading);
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1;
+      padding: 5px 12px;
+      border-radius: 0px;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+      text-transform: uppercase;
+    }
+
+    .skio-group-title {
+      font-family: var(--font-heading);
+      font-size: 17px;
+      font-weight: 700;
+      color: #151515;
+      line-height: 1.2;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .skio-price-current {
+      font-family: var(--font-heading);
+      font-size: 28px;
+      font-weight: 700;
+      color: #FF7126;
+      line-height: 1.15;
+      margin-top: 4px;
+    }
+
+    .skio-per-day {
+      font-family: var(--font-heading);
+      font-size: 13px;
+      font-weight: 700;
+      color: #151515;
+      margin-top: 4px;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .skio-per-day s {
+      color: #888;
+      font-weight: 500;
+      margin-right: 4px;
+    }
+
+    .skio-per-day--muted {
+      color: #7a7a7a;
+      font-weight: 600;
+    }
+
+    .skio-frequency-select {
+      display: none;
+    }
+
+    /* Hide 2 Month Serving variant card just like live PDP */
+    .NW-Featured-Product .variant-input-wrap .variant-input[data-value="2 Month Serving"] {
+      display: none !important;
+    }
+
+    @media screen and (max-width: 749px) {
+      .skio-plan-picker-ui {
+        gap: 10px;
+      }
+
+      .skio-group-title {
+        font-size: 14px;
+      }
+
+      .skio-price-current {
+        font-size: 24px;
+      }
+
+      .skio-per-day {
+        font-size: 11px;
+      }
+    }
+
+    /* ATC Button */
+    .NW-Featured-Product form button.button {
+      margin: 0px;
+      width: 100%;
+      font-size: 22px;
+    }
+
+    .NW-Main-Product form button.button {
+      text-transform: uppercase;
+    }
+
+    .NW-Featured-Product form button.button .product__price {
+      display: none;
+    }
+
+    .button-below-info {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 12px;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 15px;
+      text-align: center;
+      color: #3A3A3A;
+    }
+
+    .button-below-info img {
+      width: 20px;
+    }
+
+    /* Sticky Add To Cart */
+    .sticky-add-to-cart {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: #fff;
+      z-index: 9;
+      padding: 20px 20px 15px;
+      box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.08);
+      transform: translateY(130%);
+      transition: all 500ms;
+    }
+
+    .sticky-add-to-cart.sticky-header-active {
+      transform: translateY(0);
+    }
+
+    .sticky-add-to-cart .button {
+      width: 100%;
+      max-width: 535px;
+      display: flex;
+      margin-left: auto;
+      margin-right: auto;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .atc-button-info {
+      margin-top: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+    }
+
+    .sticky-add-to-cart .button .product__price::before {
+      content: '- ';
+      margin-left: 3px;
+    }
+
+    .sticky-add-to-cart .button .product__price::after {
+      content: '/Month';
+    }
+
+    .atc-button-info-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 17px;
+      color: #3A3A3A;
+    }
+
+    .atc-button-info-item.atc-button-info-item-shipping img {
+      width: 20px;
+      height: auto;
+      display: block;
+    }
+
+    .atc-button-info-item.atc-button-info-item-cancle img {
+      display: block;
+      width: 14px;
+      height: auto;
+    }
+
+    .atc-button-info-item.atc-button-info-item-cancle:not(.sticky-add-to-cart--has-subscription .atc-button-info-item.atc-button-info-item-cancle),
+    .sticky-add-to-cart .button .product__price:not(.sticky-add-to-cart--has-subscription .button .product__price) {
+      display: none;
+    }
+
+    /* Demo Cart Toast Notification */
+    .pdp-cart-toast {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      max-width: 340px;
+      background: #151515;
+      color: #fff;
+      padding: 16px 18px;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+      z-index: 9999;
+      font-size: 13px;
+      line-height: 1.45;
+      transform: translateY(-20px);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 240ms ease;
+    }
+
+    .pdp-cart-toast.is-visible {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .pdp-cart-toast strong {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 16px;
+      color: #FF7126;
+      margin-bottom: 4px;
+    }
+
+    /* Responsive Rules from source-code.html */
+    @media screen and (max-width: 1024px) {
+      .cp-option-title {
+        font-size: 12px;
+        line-height: 1.1;
+      }
+
+      .cp-option-image img {
+        height: 41px;
+      }
+
+      .cp-option-discount {
+        font-size: 10px;
+        padding: 5px 7px;
+        top: -11px;
+      }
+
+      .NW-Featured-Product .grid .grid__item {
+        width: calc(50% - 12px);
+      }
+
+      .NW-Featured-Product .grid {
+        column-gap: 24px;
+      }
+
+      .NW-Featured-Product {
+        padding-bottom: 60px;
+      }
+
+      .NW-Main-Product .variant-input-wrap .variant-input label {
+        height: 140px;
+      }
+
+      .cp-option-price {
+        font-size: 14px;
+        line-height: 18px;
+      }
+    }
+
+    @media screen and (max-width: 749px) {
+      .page-width {
+        padding: 0px 16px;
+      }
+
+      h1, .h1 {
+        font-size: 30px;
+        line-height: 36px;
+      }
+
+      h2, .h2 {
+        font-size: 28px;
+        line-height: 33px;
+      }
+
+      .button {
+        height: 44px;
+        line-height: 24px;
+        border-radius: 8px;
+        min-width: unset;
+        padding: 8px 15px;
+      }
+
+      .NW-Featured-Product .grid {
+        flex-direction: column;
+        gap: 0px;
+      }
+
+      .NW-Featured-Product .grid .grid__item {
+        width: 100%;
+      }
+
+      .NW-Featured-Product .product__thumbs .product__thumbs--scroller {
+        display: block;
+      }
+
+      .NW-Main-Product .product__thumbs--scroller .product__thumb-item {
+        width: 60px;
+        flex: 0 0 60px;
+        margin-right: 0px;
+        height: 60px;
+      }
+
+      .NW-Main-Product .product__thumbs .product__thumb-arrow {
+        top: calc(50% - 35px);
+      }
+
+      .NW-Main-Product .product__thumbs--below {
+        margin-top: 10px;
+      }
+
+      .NW-Main-Product {
+        padding-top: 16px;
+        padding-bottom: 20px;
+      }
+
+      .product__photo-dots {
+        display: flex;
+      }
+
+      .NW-Featured-Product .product-single__meta {
+        max-width: 100%;
+        padding-top: 0px;
+        margin-top: 15px;
+      }
+
+      .featured-product-rating .text-m {
+        font-size: 12px;
+        line-height: 16px;
+      }
+
+      .NW-Featured-Product .variant-input-wrap {
+        gap: 10px;
+      }
+
+      .NW-Featured-Product .variant-input-wrap .variant-input {
+        width: calc(50% - 5px);
+      }
+
+      .NW-Featured-Product .variant-input-wrap .variant-input label {
+        height: 105px;
+        margin: 0px;
+        border-radius: 3px;
+        gap: 0px;
+        padding: 15px 2px 6px !important;
+      }
+
+      .cp-option-discount {
+        font-size: 9px;
+        padding: 4px 7px;
+        top: -9px;
+        line-height: 1;
+      }
+
+      .cp-option-image img {
+        height: 54px;
+      }
+
+      .cp-option-title {
+        font-size: 11px;
+        line-height: 12px;
+        margin-top: 10px;
+      }
+
+      .cp-option-price {
+        display: none;
+      }
+
+      .NW-Featured-Product form button.button {
+        font-size: 20px;
+      }
+
+      .button-below-info {
+        font-size: 12px;
+        line-height: 14px;
+      }
+
+      .button-below-info img {
+        width: 17px;
+      }
+
+      .p-info-list .rte {
+        font-size: 16px;
+        line-height: 19px;
+      }
+
+      .p-info-list .rte ul li {
+        padding-left: 25px;
+        width: 100%;
+        max-width: 150px;
+      }
+
+      .p-info-list .rte ul li::before {
+        width: 15px;
+        background-position: right;
+        height: 11px;
+      }
+
+      .NW-Main-Product .featured-product-shortdescription .rte {
+        font-size: 14px;
+        line-height: 18px;
+      }
+
+      .p-info-list {
+        margin-top: 15px;
+      }
+
+      .p-info-list .rte ul {
+        row-gap: 8px;
+        column-gap: 5px;
+      }
+
+      .sticky-add-to-cart {
+        padding: 15px;
+      }
+
+      .atc-button-info {
+        gap: 20px;
+      }
+
+      .atc-button-info-item {
+        font-size: 12px;
+        line-height: 14px;
+        gap: 5px;
+      }
+
+      .atc-button-info-item.atc-button-info-item-cancle img {
+        width: 12px;
+      }
+
+      .atc-button-info-item.atc-button-info-item-shipping img {
+        width: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="main-content" id="MainContent">
+    <div id="shopify-section-template--17632735723700__main" class="shopify-section">
+      <div class="NW-Featured-Product NW-Main-Product">
+        <div id="ProductSection-template--17632735723700__main"
+          class="product-section"
+          data-section-id="template--17632735723700__main"
+          data-product-id="6195281756340"
+          data-section-type="product"
+          data-product-title="Dose by Mindhoney®"
+          data-product-handle="mindhoney"
+          data-history="true"
+          data-modal="false">
+
+          <div class="page-content">
+            <div class="page-width">
+              <div class="grid">
+
+                <!-- LEFT: Product Media Gallery -->
+                <div class="grid__item medium-up--one-half product-single__sticky">
+                  <div data-product-images data-zoom="false" data-has-slideshow="true">
+                    <div class="product__photos product__photos--below">
+                      <div class="product__main-photos" data-product-single-media-group>
+                        <div data-product-photos class="product-slideshow" id="ProductSlideshow">
+
+                          <div class="product-main-slide starting-slide is-active" data-index="0">
+                            <div data-product-image-main class="product-image-main">
+                              <div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+                                <img src="https://mindhoney.co/cdn/shop/files/newbottle_bigger-728745_1080x.png?v=1762480965" alt="Dose by Mindhoney®">
+                              </div>
+                            </div>
+                          </div>
+
+                          <div class="product-main-slide secondary-slide" data-index="1">
+                            <div data-product-image-main class="product-image-main">
+                              <div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+                                <img src="https://mindhoney.co/cdn/shop/files/14_7dcd5851-ccdc-4036-b2ba-cd1922596a89-540775_1080x.png?v=1750887244" alt="Dose by Mindhoney®">
+                              </div>
+                            </div>
+                          </div>
+
+                          <div class="product-main-slide secondary-slide" data-index="2">
+                            <div data-product-image-main class="product-image-main">
+                              <div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+                                <img src="https://mindhoney.co/cdn/shop/files/12_145e9265-58e1-414c-b351-6345ec8deaba-647504_1080x.png?v=1746147404" alt="Dose by Mindhoney®">
+                              </div>
+                            </div>
+                          </div>
+
+                          <div class="product-main-slide secondary-slide" data-index="3">
+                            <div data-product-image-main class="product-image-main">
+                              <div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+                                <img src="https://mindhoney.co/cdn/shop/files/DOSE_PANEL-183580_1080x.png?v=1746147404" alt="Dose by Mindhoney® Supplement Facts">
+                              </div>
+                            </div>
+                          </div>
+
+                          <div class="product-main-slide secondary-slide" data-index="4">
+                            <div data-product-image-main class="product-image-main">
+                              <div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+                                <img src="https://mindhoney.co/cdn/shop/files/15_faab2972-6ae3-4495-ac9b-c15445c1d9da-997142_1080x.png?v=1746147404" alt="Dose by Mindhoney®">
+                              </div>
+                            </div>
+                          </div>
+
+                          <div class="product-main-slide secondary-slide" data-index="5">
+                            <div data-product-image-main class="product-image-main">
+                              <div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+                                <img src="https://mindhoney.co/cdn/shop/files/16_c1d931a5-17fe-4cd6-a553-2241018cf788-884323_1080x.png?v=1746147404" alt="Dose by Mindhoney®">
+                              </div>
+                            </div>
+                          </div>
+
+                          <div class="product-main-slide secondary-slide" data-index="6">
+                            <div data-product-image-main class="product-image-main">
+                              <div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+                                <img src="https://mindhoney.co/cdn/shop/files/11_2c770af9-9f20-477e-aa14-13ad22e2f5c2-240026_1080x.png?v=1729892367" alt="Dose by Mindhoney®">
+                              </div>
+                            </div>
+                          </div>
+
+                        </div>
+                        <div class="product__photo-dots product__photo-dots--template--17632735723700__main" id="ProductPhotoDots"></div>
+                      </div>
+
+                      <div data-product-thumbs class="product__thumbs product__thumbs--below" data-position="below">
+                        <button type="button" class="product__thumb-arrow product__thumb-arrow--prev hide" aria-label="Previous image">
+                          <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-chevron-left" viewBox="0 0 284.49 498.98"><path d="M249.49 0a35 35 0 0 1 24.75 59.75L84.49 249.49l189.75 189.74a35.002 35.002 0 1 1-49.5 49.5L10.25 274.24a35 35 0 0 1 0-49.5L224.74 10.25A34.89 34.89 0 0 1 249.49 0z"/></svg>
+                        </button>
+
+                        <div class="product__thumbs--scroller" id="ProductThumbsScroller">
+                          <div class="product__thumb-item" data-index="0">
+                            <div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+                              <a href="https://mindhoney.co/cdn/shop/files/newbottle_bigger-728745_1800x1800.png?v=1762480965" data-product-thumb class="product__thumb js-no-transition is-active" data-index="0" data-id="30716400861364">
+                                <img src="https://mindhoney.co/cdn/shop/files/newbottle_bigger-728745_360x.png?v=1762480965" alt="Dose by Mindhoney®">
+                              </a>
+                            </div>
+                          </div>
+
+                          <div class="product__thumb-item" data-index="1">
+                            <div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+                              <a href="https://mindhoney.co/cdn/shop/files/14_7dcd5851-ccdc-4036-b2ba-cd1922596a89-540775_1800x1800.png?v=1750887244" data-product-thumb class="product__thumb js-no-transition" data-index="1" data-id="30905710477492">
+                                <img src="https://mindhoney.co/cdn/shop/files/14_7dcd5851-ccdc-4036-b2ba-cd1922596a89-540775_360x.png?v=1750887244" alt="Dose by Mindhoney®">
+                              </a>
+                            </div>
+                          </div>
+
+                          <div class="product__thumb-item" data-index="2">
+                            <div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+                              <a href="https://mindhoney.co/cdn/shop/files/12_145e9265-58e1-414c-b351-6345ec8deaba-647504_1800x1800.png?v=1746147404" data-product-thumb class="product__thumb js-no-transition" data-index="2" data-id="30905710543028">
+                                <img src="https://mindhoney.co/cdn/shop/files/12_145e9265-58e1-414c-b351-6345ec8deaba-647504_360x.png?v=1746147404" alt="Dose by Mindhoney®">
+                              </a>
+                            </div>
+                          </div>
+
+                          <div class="product__thumb-item" data-index="3">
+                            <div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+                              <a href="https://mindhoney.co/cdn/shop/files/DOSE_PANEL-183580_1800x1800.png?v=1746147404" data-product-thumb class="product__thumb js-no-transition" data-index="3" data-id="30905710444724">
+                                <img src="https://mindhoney.co/cdn/shop/files/DOSE_PANEL-183580_360x.png?v=1746147404" alt="Dose by Mindhoney® Supplement Facts">
+                              </a>
+                            </div>
+                          </div>
+
+                          <div class="product__thumb-item" data-index="4">
+                            <div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+                              <a href="https://mindhoney.co/cdn/shop/files/15_faab2972-6ae3-4495-ac9b-c15445c1d9da-997142_1800x1800.png?v=1746147404" data-product-thumb class="product__thumb js-no-transition" data-index="4" data-id="30905710510260">
+                                <img src="https://mindhoney.co/cdn/shop/files/15_faab2972-6ae3-4495-ac9b-c15445c1d9da-997142_360x.png?v=1746147404" alt="Dose by Mindhoney®">
+                              </a>
+                            </div>
+                          </div>
+
+                          <div class="product__thumb-item" data-index="5">
+                            <div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+                              <a href="https://mindhoney.co/cdn/shop/files/16_c1d931a5-17fe-4cd6-a553-2241018cf788-884323_1800x1800.png?v=1746147404" data-product-thumb class="product__thumb js-no-transition" data-index="5" data-id="30905710575796">
+                                <img src="https://mindhoney.co/cdn/shop/files/16_c1d931a5-17fe-4cd6-a553-2241018cf788-884323_360x.png?v=1746147404" alt="Dose by Mindhoney®">
+                              </a>
+                            </div>
+                          </div>
+
+                          <div class="product__thumb-item" data-index="6">
+                            <div class="image-wrap" style="height: 0; padding-bottom: 100.0%;">
+                              <a href="https://mindhoney.co/cdn/shop/files/11_2c770af9-9f20-477e-aa14-13ad22e2f5c2-240026_1800x1800.png?v=1729892367" data-product-thumb class="product__thumb js-no-transition" data-index="6" data-id="30905710608564">
+                                <img src="https://mindhoney.co/cdn/shop/files/11_2c770af9-9f20-477e-aa14-13ad22e2f5c2-240026_360x.png?v=1729892367" alt="Dose by Mindhoney®">
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+
+                        <button type="button" class="product__thumb-arrow product__thumb-arrow--next" aria-label="Next image">
+                          <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-chevron-right" viewBox="0 0 284.49 498.98"><path d="M35 498.98a35 35 0 0 1-24.75-59.75l189.74-189.74L10.25 59.75a35.002 35.002 0 0 1 49.5-49.5l214.49 214.49a35 35 0 0 1 0 49.5L59.75 488.73A34.89 34.89 0 0 1 35 498.98z"/></svg>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- RIGHT: Product Info & Buy Box -->
+                <div class="grid__item medium-up--one-half">
+                  <div class="product-single__meta">
+                    <div class="product-block product-block--header">
+                      <h1 class="h2 product-single__title">Dose by Mindhoney®</h1>
+                    </div>
+
+                    <div data-product-blocks>
+                      <!-- Yotpo Rating Widget Slot -->
+                      <div class="featured-product-rating">
+                        <div class="yotpo bottomLine" data-product-id="6195281756340">
+                          <div class="yotpo-bottomline">
+                            <span class="yotpo-stars" aria-label="4.8 out of 5 stars">★★★★★</span>
+                            <span class="text-m">1051 Reviews</span>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Sales Point -->
+                      <div class="product-block product-block--sales-point">
+                        <ul class="sales-points">
+                          <li class="sales-point">
+                            <span class="icon-and-text">
+                              <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-circle-checkmark" viewBox="0 0 64 64">
+                                <path fill="none" stroke="#000" stroke-width="2" d="M52.68 24.48A22 22 0 1 1 47 15.93M21 32l8.5 8.5L57 13"/>
+                              </svg>
+                              <span>SUBSCRIBE &amp; SAVE 50% | CODE: NEWYOU50</span>
+                            </span>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- Title -->
+                      <div class="featured-product-title">
+                        <h2 class="h2">Dose by Mindhoney®</h2>
+                      </div>
+
+                      <!-- Short Description -->
+                      <div class="featured-product-shortdescription">
+                        <div class="rte">
+                          <p>All-natural nootropic supplements made with functional mushrooms, adaptogens, nootropics, and vitamins that support enhanced daily cognitive performance.</p>
+                        </div>
+                      </div>
+
+                      <!-- Benefits Checklist -->
+                      <div class="p-info-list">
+                        <div class="rte">
+                          <ul>
+                            <li>Enhanced Focus</li>
+                            <li>Productivity</li>
+                            <li>Energy + Clarity</li>
+                            <li>Immune Support</li>
+                          </ul>
+                        </div>
+                      </div>
+
+                      <!-- Variant Selector -->
+                      <div class="product-block" id="form-variants">
+                        <div class="variant-wrapper js" data-type="button">
+                          <label class="variant__label"
+                            for="ProductSelect-template--17632735723700__main-6195281756340-option-0">
+                            Serving Size
+                          </label>
+
+                          <fieldset class="variant-input-wrap"
+                            name="Serving Size"
+                            data-index="option1"
+                            data-handle="serving-size"
+                            id="ProductSelect-template--17632735723700__main-6195281756340-option-0">
+                            <legend class="hide">Serving Size</legend>
+
+                            <div class="variant-input" data-index="option1" data-value="1 Month Serving">
+                              <input type="radio"
+                                checked="checked"
+                                form="AddToCartForm-template--17632735723700__main-6195281756340"
+                                value="1 Month Serving"
+                                data-index="option1"
+                                name="Serving Size"
+                                data-variant-input
+                                id="ProductSelect-template--17632735723700__main-6195281756340-option-serving-size-1+Month+Serving">
+                              <label for="ProductSelect-template--17632735723700__main-6195281756340-option-serving-size-1+Month+Serving">
+                                <div class="cp-option-discount">REG: $45/BOTTLE</div>
+                                <div class="cp-option-image">
+                                  <img src="https://mindhoney.co/cdn/shop/files/MH_4x5_7-Photoroom_2.png?v=1727498522" alt="1 Month Serving">
+                                </div>
+                                <div class="cp-option-title">1 Month Serving</div>
+                                <div class="cp-option-price">$36.95</div>
+                              </label>
+                            </div>
+
+                            <div class="variant-input" data-index="option1" data-value="2 Month Serving">
+                              <input type="radio"
+                                form="AddToCartForm-template--17632735723700__main-6195281756340"
+                                value="2 Month Serving"
+                                data-index="option1"
+                                name="Serving Size"
+                                data-variant-input
+                                id="ProductSelect-template--17632735723700__main-6195281756340-option-serving-size-2+Month+Serving">
+                              <label for="ProductSelect-template--17632735723700__main-6195281756340-option-serving-size-2+Month+Serving">
+                                <div class="cp-option-title">2 Month Serving</div>
+                              </label>
+                            </div>
+
+                            <div class="variant-input" data-index="option1" data-value="3 Month Serving">
+                              <input type="radio"
+                                form="AddToCartForm-template--17632735723700__main-6195281756340"
+                                value="3 Month Serving"
+                                data-index="option1"
+                                name="Serving Size"
+                                data-variant-input
+                                id="ProductSelect-template--17632735723700__main-6195281756340-option-serving-size-3+Month+Serving">
+                              <label for="ProductSelect-template--17632735723700__main-6195281756340-option-serving-size-3+Month+Serving">
+                                <div class="cp-option-discount">BUNDLE &amp; SAVE</div>
+                                <div class="cp-option-image">
+                                  <img src="https://mindhoney.co/cdn/shop/files/Group_64103.png?v=1727498523" alt="3 Month Serving">
+                                </div>
+                                <div class="cp-option-title">3 Month Serving</div>
+                                <div class="cp-option-price">$26/BOTTLE</div>
+                              </label>
+                            </div>
+
+                            <div class="variant-input" data-index="option1" data-value="6 Month Serving">
+                              <input type="radio"
+                                form="AddToCartForm-template--17632735723700__main-6195281756340"
+                                value="6 Month Serving"
+                                data-index="option1"
+                                name="Serving Size"
+                                data-variant-input
+                                id="ProductSelect-template--17632735723700__main-6195281756340-option-serving-size-6+Month+Serving">
+                              <label for="ProductSelect-template--17632735723700__main-6195281756340-option-serving-size-6+Month+Serving">
+                                <div class="cp-option-discount">BUNDLE &amp; SAVE</div>
+                                <div class="cp-option-image">
+                                  <img src="https://mindhoney.co/cdn/shop/files/Group_64104.png?v=1727498523" alt="6 Month Serving">
+                                </div>
+                                <div class="cp-option-title">6 Month Serving</div>
+                                <div class="cp-option-price">$24/BOTTLE</div>
+                              </label>
+                            </div>
+                          </fieldset>
+                        </div>
+                      </div>
+
+                      <!-- Purchase Options Label -->
+                      <label class="variant__label">Purchase Options</label>
+
+                      <!-- Add To Cart Form -->
+                      <div class="product-block" id="atc-button">
+                        <div class="product-block">
+                          <form method="post" action="/cart/add" id="AddToCartForm-template--17632735723700__main-6195281756340" accept-charset="UTF-8" class="product-single__form" enctype="multipart/form-data">
+                            <input type="hidden" name="form_type" value="product">
+                            <input type="hidden" name="utf8" value="✓">
+
+                            <!-- Working 2-Column Subscription / One-Time Plan Picker matching live PDP -->
+                            <div class="skio-plan-picker-ui" id="SkioPlanPicker" data-start-subscription="true">
+                              <!-- Subscription Option -->
+                              <div class="skio-group-container skio-group-container--selected" data-plan-type="subscription">
+                                <span class="skio-save-badge">★ SAVE BIG ★</span>
+                                <label class="skio-group-label">
+                                  <input type="radio" class="skio-radio-input" name="purchase_type" value="subscription" checked>
+                                  <span class="skio-group-title">SUBSCRIBE &amp; SAVE</span>
+                                  <span class="skio-price-current" id="SkioSubPrice">$29.56</span>
+                                  <span class="skio-per-day" id="SkioPerDay"><s>$1.50</s> $0.99/DAY</span>
+                                </label>
+                                <span class="hide" id="SkioSubCompare">$36.95</span>
+                              </div>
+
+                              <!-- One-Time Option -->
+                              <div class="skio-group-container" data-plan-type="onetime">
+                                <span class="skio-save-badge">ONE-TIME</span>
+                                <label class="skio-group-label">
+                                  <input type="radio" class="skio-radio-input" name="purchase_type" value="onetime">
+                                  <span class="skio-group-title">ONE-TIME PURCHASE</span>
+                                  <span class="skio-price-current" id="SkioOneTimePrice">$36.95</span>
+                                  <span class="skio-per-day skio-per-day--muted">NO SUBSCRIPTION</span>
+                                </label>
+                              </div>
+                            </div>
+
+                            <select id="SkioFrequencySelect" class="skio-frequency-select" aria-hidden="true">
+                              <option value="1074430132">Every 30 Days</option>
+                              <option value="1074462900">Every 60 Days</option>
+                              <option value="1074495668">Every 90 Days</option>
+                              <option value="1074528436">Every 180 Days</option>
+                            </select>
+
+                            <input type="hidden" aria-hidden="true" name="selling_plan" id="SellingPlanInput" value="1074430132">
+
+                            <button type="submit" name="add" data-add-to-cart class="button add-to-cart" id="MainAddToCartBtn">
+                              <span class="product__price">$29.56</span>
+                              <span>Add to Cart</span>
+                            </button>
+
+                            <div class="button-below-info">
+                              <img src="https://mindhoney.co/cdn/shop/files/Mask_group_8.png?v=1727527419" alt="FREE SHIPPING INCLUDED">
+                              <span>FREE SHIPPING INCLUDED</span>
+                            </div>
+
+                            <select name="id" data-product-select class="product-single__variants no-js hide" id="ProductVariantSelect">
+                              <option selected="selected" value="41060005773492">1 Month Serving - $36.95 USD</option>
+                              <option value="41060005806260">2 Month Serving - $64.95 USD</option>
+                              <option value="41060005839028">3 Month Serving - $94.95 USD</option>
+                              <option value="42303709380788">6 Month Serving - $179.95 USD</option>
+                            </select>
+
+                            <input type="hidden" name="product-id" value="6195281756340">
+                            <input type="hidden" name="section-id" value="template--17632735723700__main">
+                          </form>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sticky Add To Cart Bar (appears when scrolling past main ATC button) -->
+      <div class="sticky-add-to-cart sticky-add-to-cart--has-subscription" id="StickyAddToCart">
+        <div class="sticky-add-to-cart__item">
+          <button type="button" class="button button--primary" id="atc">
+            Add to Cart
+            <span class="product__price">$29.56</span>
+          </button>
+          <div class="atc-button-info">
+            <div class="atc-button-info-item atc-button-info-item-shipping">
+              <img src="https://mindhoney.co/cdn/shop/files/Mask_group_8.png?v=1727527419" alt="FREE SHIPPING INCLUDED">
+              <span>FREE SHIPPING INCLUDED</span>
+            </div>
+            <div class="atc-button-info-item atc-button-info-item-cancle">
+              <img src="https://mindhoney.co/cdn/shop/files/Vector_13.svg?v=1728975249" alt="CANCEL ANYTIME">
+              <span>CANCEL ANYTIME</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Toast feedback for Add to Cart -->
+  <div class="pdp-cart-toast" id="CartToast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Exact variant & selling plan data extracted from source-code.html
+      const PRODUCT_DATA = {
+        id: 6195281756340,
+        title: 'Dose by Mindhoney®',
+        handle: 'mindhoney',
+        variants: [
+          {
+            id: 41060005773492,
+            title: '1 Month Serving',
+            price: 3695,
+            subPrice: 2956,
+            defaultSellingPlanId: '1074430132',
+            metafield: { bottle_text: '/DAY', strike_price: '$1.50', price: '$0.99' }
+          },
+          {
+            id: 41060005806260,
+            title: '2 Month Serving',
+            price: 6495,
+            subPrice: 5196,
+            defaultSellingPlanId: '1074462900',
+            metafield: { bottle_text: '', strike_price: '', price: '' }
+          },
+          {
+            id: 41060005839028,
+            title: '3 Month Serving',
+            price: 9495,
+            subPrice: 7596,
+            defaultSellingPlanId: '1074495668',
+            metafield: { bottle_text: '/DAY', strike_price: '$1.50', price: '$0.85' }
+          },
+          {
+            id: 42303709380788,
+            title: '6 Month Serving',
+            price: 17995,
+            subPrice: 14396,
+            defaultSellingPlanId: '1074528436',
+            metafield: { bottle_text: '/DAY', strike_price: '$1.50', price: '$0.80' }
+          }
+        ]
+      };
+
+      const formatMoney = (cents) => '$' + (cents / 100).toFixed(2);
+
+      // =========================================================
+      // 1. PRODUCT GALLERY / SLIDESHOW
+      // =========================================================
+      const slides = Array.from(document.querySelectorAll('.product-main-slide'));
+      const thumbLinks = Array.from(document.querySelectorAll('[data-product-thumb]'));
+      const thumbItems = Array.from(document.querySelectorAll('.product__thumb-item'));
+      const prevBtn = document.querySelector('.product__thumb-arrow--prev');
+      const nextBtn = document.querySelector('.product__thumb-arrow--next');
+      const dotsContainer = document.getElementById('ProductPhotoDots');
+      const slideshowEl = document.getElementById('ProductSlideshow');
+
+      let currentSlide = 0;
+
+      // Build mobile dots
+      const dots = slides.map((_, idx) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'product__photo-dot' + (idx === 0 ? ' is-active' : '');
+        dot.setAttribute('aria-label', 'Go to image ' + (idx + 1));
+        dot.addEventListener('click', () => goToSlide(idx));
+        dotsContainer.appendChild(dot);
+        return dot;
+      });
+
+      function goToSlide(index) {
+        if (index < 0 || index >= slides.length) return;
+        currentSlide = index;
+
+        slides.forEach((slide, i) => {
+          slide.classList.toggle('is-active', i === currentSlide);
+        });
+
+        thumbLinks.forEach((link, i) => {
+          link.classList.toggle('is-active', i === currentSlide);
+        });
+
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('is-active', i === currentSlide);
+        });
+
+        if (prevBtn) prevBtn.classList.toggle('hide', currentSlide === 0);
+        if (nextBtn) nextBtn.classList.toggle('hide', currentSlide === slides.length - 1);
+
+        if (thumbItems[currentSlide]) {
+          thumbItems[currentSlide].scrollIntoView({
+            behavior: 'smooth',
+            block: 'nearest',
+            inline: 'center'
+          });
+        }
+      }
+
+      thumbLinks.forEach((link) => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const idx = parseInt(link.dataset.index, 10);
+          goToSlide(idx);
+        });
+      });
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+          goToSlide(currentSlide > 0 ? currentSlide - 1 : slides.length - 1);
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+          goToSlide(currentSlide < slides.length - 1 ? currentSlide + 1 : 0);
+        });
+      }
+
+      // Keyboard navigation
+      document.addEventListener('keydown', (e) => {
+        if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+        if (e.key === 'ArrowLeft') goToSlide(Math.max(0, currentSlide - 1));
+        if (e.key === 'ArrowRight') goToSlide(Math.min(slides.length - 1, currentSlide + 1));
+      });
+
+      // Touch swipe support on main image
+      let touchStartX = 0;
+      slideshowEl.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+
+      slideshowEl.addEventListener('touchend', (e) => {
+        const diff = e.changedTouches[0].screenX - touchStartX;
+        if (Math.abs(diff) > 40) {
+          if (diff < 0 && currentSlide < slides.length - 1) goToSlide(currentSlide + 1);
+          if (diff > 0 && currentSlide > 0) goToSlide(currentSlide - 1);
+        }
+      }, { passive: true });
+
+      // =========================================================
+      // 2. VARIANT & SUBSCRIPTION PLAN PICKER
+      // =========================================================
+      const variantRadios = Array.from(document.querySelectorAll('input[data-variant-input]'));
+      const variantSelect = document.getElementById('ProductVariantSelect');
+      const planRadios = Array.from(document.querySelectorAll('input[name="purchase_type"]'));
+      const planContainers = Array.from(document.querySelectorAll('.skio-group-container'));
+      const frequencySelect = document.getElementById('SkioFrequencySelect');
+      const sellingPlanInput = document.getElementById('SellingPlanInput');
+      const subPriceEl = document.getElementById('SkioSubPrice');
+      const subCompareEl = document.getElementById('SkioSubCompare');
+      const oneTimePriceEl = document.getElementById('SkioOneTimePrice');
+      const perDayEl = document.getElementById('SkioPerDay');
+      const priceTargets = Array.from(document.querySelectorAll('.product__price'));
+      const stickyBar = document.getElementById('StickyAddToCart');
+      const stickyBtn = document.getElementById('atc');
+      const mainForm = document.getElementById('AddToCartForm-template--17632735723700__main-6195281756340');
+      const toastEl = document.getElementById('CartToast');
+
+      let selectedVariant = PRODUCT_DATA.variants[0];
+      let isSubscription = true;
+      let toastTimer = null;
+
+      function updateUI() {
+        const activePrice = isSubscription ? selectedVariant.subPrice : selectedVariant.price;
+
+        // Sync hidden select
+        if (variantSelect) {
+          variantSelect.value = String(selectedVariant.id);
+        }
+
+        // Update Skio price display
+        subCompareEl.textContent = formatMoney(selectedVariant.price);
+        subPriceEl.textContent = formatMoney(selectedVariant.subPrice);
+        oneTimePriceEl.textContent = formatMoney(selectedVariant.price);
+
+        // Update per-day metafield text
+        const mf = selectedVariant.metafield;
+        if (mf && mf.price) {
+          perDayEl.style.display = 'inline';
+          perDayEl.innerHTML = (mf.strike_price ? '<s>' + mf.strike_price + '</s> ' : '') + mf.price + mf.bottle_text;
+        } else {
+          perDayEl.style.display = 'none';
+        }
+
+        // Update plan container states
+        planContainers.forEach((container) => {
+          const type = container.dataset.planType;
+          const active = (isSubscription && type === 'subscription') || (!isSubscription && type === 'onetime');
+          container.classList.toggle('skio-group-container--selected', active);
+        });
+
+        // Update selling plan hidden input
+        sellingPlanInput.value = isSubscription ? frequencySelect.value : '';
+
+        // Update all .product__price spans (main CTA + sticky CTA)
+        priceTargets.forEach((el) => {
+          el.textContent = formatMoney(activePrice);
+        });
+
+        // Toggle sticky bar subscription modifier class (shows /Month + CANCEL ANYTIME)
+        stickyBar.classList.toggle('sticky-add-to-cart--has-subscription', isSubscription);
+      }
+
+      variantRadios.forEach((radio) => {
+        radio.addEventListener('change', () => {
+          const match = PRODUCT_DATA.variants.find((v) => v.title === radio.value);
+          if (match) {
+            selectedVariant = match;
+            frequencySelect.value = match.defaultSellingPlanId;
+            updateUI();
+            document.dispatchEvent(new CustomEvent('variant:change', { detail: { variant: match } }));
+          }
+        });
+      });
+
+      planRadios.forEach((radio) => {
+        radio.addEventListener('change', () => {
+          isSubscription = radio.value === 'subscription';
+          updateUI();
+        });
+      });
+
+      frequencySelect.addEventListener('change', () => {
+        sellingPlanInput.value = isSubscription ? frequencySelect.value : '';
+      });
+
+      // =========================================================
+      // 3. ADD TO CART & STICKY ATC
+      // =========================================================
+      function showToast(html) {
+        toastEl.innerHTML = html;
+        toastEl.classList.add('is-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove('is-visible');
+        }, 3800);
+      }
+
+      mainForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const activePrice = isSubscription ? selectedVariant.subPrice : selectedVariant.price;
+        const frequencyText = frequencySelect.options[frequencySelect.selectedIndex].text;
+        const planSummary = isSubscription
+          ? 'Subscription (' + frequencyText + ', Plan ID: ' + sellingPlanInput.value + ')'
+          : 'One-Time Purchase';
+
+        showToast(
+          '<strong>Added to Cart (Preview)</strong>' +
+          '<div>' + PRODUCT_DATA.title + ' — ' + selectedVariant.title + '</div>' +
+          '<div>' + planSummary + '</div>' +
+          '<div>Price: ' + formatMoney(activePrice) + ' · Variant ID: ' + selectedVariant.id + '</div>'
+        );
+
+        if (stickyBtn) {
+          setTimeout(() => stickyBtn.classList.remove('btn--loading'), 300);
+        }
+      });
+
+      if (stickyBtn) {
+        stickyBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          stickyBtn.classList.add('btn--loading');
+          const mainCTA = mainForm.querySelector('button[name="add"]');
+          if (mainCTA) mainCTA.click();
+        });
+      }
+
+      // Show sticky ATC only when main ATC button is scrolled out of view
+      const atcSection = document.getElementById('atc-button');
+      if (atcSection && 'IntersectionObserver' in window) {
+        const stickyObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            stickyBar.classList.toggle('sticky-header-active', !entry.isIntersecting && entry.boundingClientRect.top < 0);
+          });
+        }, { threshold: 0 });
+        stickyObserver.observe(atcSection);
+      }
+
+      // Initialize
+      updateUI();
+      goToSlide(0);
+    })();
+  </script>
+</body>
+</html>
