@@ -7,30 +7,30 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Blinker:wght@400;600;700;800&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
     :root {
       --bg: #ffffff;
-      --surface: #f7f6f3;
-      --surface-alt: #f2f2f2;
-      --ink: #151515;
-      --ink-muted: #5a5a5a;
-      --ink-soft: #7b7b7b;
-      --border: #e4e2dd;
-      --border-strong: #151515;
-      --accent: #ff7126;
-      --accent-dark: #e85f17;
-      --accent-soft: #fff2eb;
-      --green: #16a34a;
-      --green-soft: #ecfdf3;
-      --font-heading: "Blinker", sans-serif;
-      --font-body: "Prompt", sans-serif;
-      --radius-sm: 8px;
-      --radius-md: 12px;
-      --radius-lg: 16px;
-      --shadow-sm: 0 2px 10px rgba(21, 21, 21, 0.05);
-      --shadow-md: 0 12px 32px rgba(21, 21, 21, 0.12);
+      --surface: #f7f7f5;
+      --surface-alt: #f2f2ef;
+      --ink: #121212;
+      --ink-muted: #555550;
+      --ink-soft: #82827c;
+      --border: #e6e6e1;
+      --border-strong: #121212;
+      --accent: #e25d1a;
+      --accent-dark: #c54b0f;
+      --accent-soft: #fdf1ea;
+      --green: #18794e;
+      --green-soft: #f1f9f4;
+      --font-heading: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --radius-sm: 6px;
+      --radius-md: 8px;
+      --radius-lg: 10px;
+      --shadow-sm: 0 1px 3px rgba(18, 18, 18, 0.04);
+      --shadow-md: 0 16px 40px rgba(18, 18, 18, 0.14);
     }
 
     *, *::before, *::after {
@@ -2455,25 +2455,6 @@
       margin-bottom: 3px;
     }
 
-    /* Placeholder Reviews Anchor Section */
-    .reviews-anchor {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 36px 24px 0;
-      border-top: 1px solid var(--border);
-    }
-
-    .reviews-anchor h2 {
-      font-size: 26px;
-      margin-bottom: 6px;
-    }
-
-    .reviews-anchor p {
-      margin: 0;
-      font-size: 13px;
-      color: var(--ink-muted);
-    }
-
     /* =========================================
        RESPONSIVE
        ========================================= */
@@ -2490,7 +2471,7 @@
 
     @media (max-width: 640px) {
       .pdp-shell {
-        padding: 16px 14px 48px;
+        padding: 16px 14px 96px;
       }
 
       .review-pill {
@@ -2508,13 +2489,35 @@
         font-size: 30px;
       }
 
+      .gallery-col {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
       .gallery-layout {
-        grid-template-columns: 1fr;
+        display: contents;
+      }
+
+      .gallery-stage {
+        order: 1;
+      }
+
+      .gallery-thumbs {
+        order: 2;
+        gap: 6px;
+        margin-top: 0;
       }
 
       .gallery-feature-rail {
+        order: 3;
         grid-template-columns: repeat(3, 1fr);
         grid-template-rows: auto;
+      }
+
+      .supp-facts-btn {
+        order: 4;
+        margin-top: 0;
       }
 
       .feature-rail-card + .feature-rail-card {
@@ -2533,10 +2536,6 @@
 
       .feature-rail-sub {
         display: none;
-      }
-
-      .gallery-thumbs {
-        gap: 6px;
       }
 
       .sf-modal-card {
@@ -2592,6 +2591,803 @@
         width: 100%;
       }
     }
+    /* =========================================
+       PROFESSIONAL ART-DIRECTION POLISH LAYER
+       (Keeps every layout element, removes AI gloss/noise)
+       ========================================= */
+    body {
+      background: #ffffff;
+      color: var(--ink);
+      font-family: var(--font-body);
+    }
+
+    /* Tabular alignment on all prices & counts */
+    .serving-price, .serving-per-day, .serving-big-num,
+    .sub-price-current, .sub-price-compare, .atc-btn-price-pill,
+    .review-score, .review-count, .gallery-counter, .sf-num, .sf-dv,
+    .rev-score-num, .sticky-atc-btn {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Calm, confident typography (reduce ALL-CAPS micro-label noise) */
+    .product-title {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.028em;
+      line-height: 1.14;
+    }
+
+    .product-desc {
+      font-size: 14.5px;
+      line-height: 1.58;
+      color: #555550;
+    }
+
+    /* Clean neutral studio surfaces (remove yellow-cream cast) */
+    .gallery-feature-rail,
+    .review-pill,
+    .stock-strip,
+    .benefit-pill,
+    .trust-badges-grid,
+    .spec-tab-btn.is-active,
+    .spec-tab-panel,
+    .welcome-gift-box,
+    .rev-drawer-summary,
+    .sf-modal-card {
+      background-color: #f7f7f5;
+      border-color: #e6e6e1;
+    }
+
+    .gallery-feature-rail {
+      background: #f7f7f5;
+      border-color: #e6e6e1;
+    }
+
+    .feature-rail-card:hover {
+      background: #efefec;
+      border-left-color: var(--accent);
+    }
+
+    .feature-rail-index {
+      opacity: 0.45;
+      font-size: 9.5px;
+      letter-spacing: 0.04em;
+    }
+
+    .feature-rail-icon {
+      box-shadow: none;
+      border-color: #e4e4de;
+    }
+
+    .feature-rail-card:hover .feature-rail-icon {
+      transform: none;
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .feature-rail-title {
+      text-transform: none;
+      letter-spacing: -0.01em;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    /* Gallery stage & Supplement Facts button */
+    .gallery-stage {
+      border-color: #e6e6e1;
+    }
+
+    .gallery-thumb {
+      border-color: #e6e6e1;
+    }
+
+    .gallery-thumb.is-active {
+      border-color: var(--ink);
+    }
+
+    .supp-facts-btn {
+      background: var(--ink);
+      border: none;
+      border-radius: 6px;
+      padding: 0;
+      height: 46px;
+      overflow: hidden;
+      display: flex;
+      align-items: stretch;
+      justify-content: space-between;
+    }
+
+    .supp-facts-btn .supp-btn-left {
+      padding: 0 16px;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .supp-btn-arrow-box {
+      width: 48px;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #ffffff;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 180ms ease;
+    }
+
+    .supp-btn-arrow-box svg {
+      transition: transform 180ms ease;
+    }
+
+    .supp-facts-btn:hover {
+      background: #1d1d1d;
+      color: #ffffff;
+    }
+
+    .supp-facts-btn .supp-btn-icon {
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .supp-facts-btn:hover .supp-btn-icon {
+      color: #ffffff;
+    }
+
+    .supp-facts-btn:hover .supp-btn-arrow-box {
+      background: var(--accent-dark);
+    }
+
+    .supp-facts-btn:hover .supp-btn-arrow-box svg {
+      transform: translateX(3px);
+    }
+
+    .supp-btn-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      text-transform: none;
+    }
+
+    /* Review pill — cleaner neutral, subtle hover */
+    .review-pill {
+      background: #f7f7f5;
+      border-color: #e6e6e1;
+    }
+
+    .review-pill:hover {
+      background: #f0f0ec;
+      border-color: #bdbdb6;
+      box-shadow: none;
+    }
+
+    /* Stock progress bar — drop flashy shimmer streak, keep clean scarcity fill */
+    .stock-strip {
+      border-radius: 7px;
+      padding: 10px 13px;
+    }
+
+    .stock-meter {
+      height: 5px;
+      background: #e5e5e0;
+    }
+
+    .stock-meter-fill {
+      background: var(--accent);
+    }
+
+    .stock-meter-fill::after {
+      display: none;
+      animation: none;
+    }
+
+    .stock-count-pill {
+      background: #fdf1ea;
+      color: var(--accent-dark);
+      border-color: #f4ccb4;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    /* Benefit pills — calmer, flatter, crisper */
+    .benefit-pill {
+      background: #f7f7f5;
+      border-color: #e6e6e1;
+    }
+
+    .benefit-pill:hover {
+      transform: none;
+      box-shadow: none;
+      border-color: #c5c5be;
+      background: #f2f2ee;
+    }
+
+    .benefit-icon {
+      width: 28px;
+      height: 28px;
+      background: #121212;
+    }
+
+    .benefit-copy strong {
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .benefit-copy span {
+      font-size: 10.5px;
+      color: #70706a;
+    }
+
+    /* Serving size cards — crisp studio edges, subtle active feel */
+    .section-label {
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      text-transform: none;
+    }
+
+    .gift-callout-pill {
+      background: var(--accent-soft);
+      border-color: #f4ccb4;
+      color: var(--accent-dark);
+      font-weight: 600;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+
+    .serving-card label {
+      border-color: #dcdcd6;
+      border-radius: 7px;
+      transition: border-color 150ms ease, background 150ms ease;
+    }
+
+    .serving-card label:hover {
+      transform: none;
+      border-color: #121212;
+    }
+
+    .serving-card input:checked + label {
+      border-color: #121212;
+      background: #f7f7f5;
+    }
+
+    .serving-big-num {
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: #d2d2cc;
+    }
+
+    .serving-badge {
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      border-radius: 4px 4px 0 0;
+    }
+
+    .serving-title {
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .serving-price {
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    /* Subscribe & Save ticket card — calmer shadow, refined header */
+    .sub-box {
+      box-shadow: none;
+      border-color: #121212;
+      border-top-color: var(--accent);
+      border-radius: 8px;
+    }
+
+    .sub-box-top {
+      background: #f6f6f3;
+      border-bottom-color: #e6e6e1;
+      border-radius: 5px 5px 0 0;
+    }
+
+    .sub-box-tab {
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      border-radius: 4px 4px 0 0;
+    }
+
+    .sub-box-title {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .sub-save-pill {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+    }
+
+    .sub-perk-check {
+      background: #fdf1ea;
+      border-color: #f4ccb4;
+      color: var(--accent-dark);
+    }
+
+    .welcome-gift-box {
+      background: #f7f7f5;
+      border-top-color: #d5d5ce;
+      border-radius: 0 0 6px 6px;
+    }
+
+    .welcome-gift-icon {
+      background: #ffffff;
+      border-color: #e2e2dc;
+      color: var(--ink);
+    }
+
+    .welcome-gift-kicker {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    /* Primary Split-Price ATC Button — flat, confident, grounded */
+    .atc-primary-btn {
+      border-radius: 7px;
+      box-shadow: none;
+      height: 54px;
+      font-size: 16.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-transform: none;
+      transition: background 160ms ease, color 160ms ease;
+    }
+
+    .atc-primary-btn:hover {
+      transform: none;
+      box-shadow: none;
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .atc-primary-btn:hover .atc-btn-price-pill {
+      background: rgba(18, 18, 18, 0.2);
+      color: #ffffff;
+    }
+
+    .atc-btn-price-pill {
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 5px;
+    }
+
+    .atc-trust-item {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: #5d5d57;
+    }
+
+    /* Guarantee & Trust Panel */
+    .guarantee-strip {
+      background: #f4faf6;
+      border-color: #d6eadc;
+      color: #2c4a36;
+    }
+
+    .trust-badges-grid {
+      border-radius: 7px;
+    }
+
+    .trust-badge-asset + .trust-badge-asset {
+      border-left-color: #e6e6e1;
+    }
+
+    .trust-badge-asset:hover {
+      background: #f0f0ec;
+    }
+
+    .trust-badge-caption {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-transform: none;
+      color: #3a3a36;
+    }
+
+    /* Folder Tabs & 4 Core Ingredients */
+    .spec-tab-btn {
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .core-ing-row {
+      border-color: #e6e6e1;
+      border-radius: 6px;
+    }
+
+    .core-ing-row:hover {
+      transform: none;
+      border-color: #c5c5be;
+    }
+
+    .core-ing-thumb {
+      background: #f7f7f5;
+      border-color: #e8e8e3;
+    }
+
+    .core-ing-name {
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .core-ing-amount {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent-dark);
+    }
+
+    /* Modals & Drawers */
+    .sf-modal-card {
+      background: #ffffff;
+      border-color: #dcdcd6;
+      border-radius: 8px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .sf-title {
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      text-transform: none;
+    }
+
+    .rev-drawer {
+      background: #ffffff;
+    }
+
+    .rev-drawer-head h3 {
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .feature-rail-index {
+      display: none !important;
+    }
+
+    /* Calm benefit pill icons (remove 4 heavy black circles competing with CTA) */
+    .benefit-icon {
+      width: 28px;
+      height: 28px;
+      background: #ffffff;
+      border: 1px solid #e2e2dc;
+      color: var(--ink);
+    }
+
+    .benefit-pill:hover .benefit-icon {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+
+    /* Clean Subscribe & Save box — remove redundant top tab & clipped ticket notches */
+    .sub-box {
+      box-shadow: none;
+      border: 1.5px solid #121212;
+      border-radius: 8px;
+      margin-top: 18px;
+      overflow: hidden;
+    }
+
+    .sub-box-tab {
+      display: none !important;
+    }
+
+    .sub-box-top {
+      background: #f6f6f3;
+      border-bottom: 1px solid #e6e6e1;
+      border-radius: 0;
+    }
+
+    .welcome-gift-box {
+      background: #f7f7f5;
+      border-top: 1px dashed #d5d5ce;
+      border-radius: 0;
+      margin: 2px -16px -15px;
+    }
+
+    .welcome-gift-box::before,
+    .welcome-gift-box::after {
+      display: none !important;
+      content: none !important;
+    }
+
+    /* Tighter polish on serving card badges */
+    .serving-badge {
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 3px 9px 2px;
+      border-radius: 4px 4px 0 0;
+    }
+
+    /* Mobile QA fixes verified across 390px and 360px */
+    @media (max-width: 640px) {
+      .serving-grid {
+        gap: 7px;
+      }
+
+      .serving-card label {
+        padding: 10px 6px 8px;
+      }
+
+      .serving-card input:checked + label {
+        padding: 9.5px 5.5px 7.5px;
+      }
+
+      .serving-visual {
+        height: 40px;
+        padding-right: 16px;
+        margin-bottom: 5px;
+      }
+
+      .serving-big-num {
+        font-size: 32px;
+      }
+
+      .serving-num-unit {
+        font-size: 10px;
+      }
+
+      .serving-visual img {
+        height: 36px;
+        max-width: 52%;
+      }
+
+      .serving-check {
+        top: 6px;
+        right: 6px;
+        width: 13px;
+        height: 13px;
+      }
+
+      .serving-badge {
+        font-size: 8.5px;
+        padding: 2px 6px 2px;
+      }
+
+      .serving-title {
+        font-size: 12.5px;
+      }
+
+      .serving-price-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1px;
+        margin-top: 2px;
+      }
+
+      .serving-price {
+        font-size: 13.5px;
+      }
+
+      .serving-per-day {
+        font-size: 10px;
+      }
+
+      .review-pill {
+        width: 100%;
+        justify-content: space-between;
+        border-radius: 10px;
+        padding: 9px 12px;
+        gap: 7px 8px;
+      }
+
+      .review-pill .avatar-circle {
+        width: 24px;
+        height: 24px;
+        font-size: 9px;
+      }
+
+      .review-pill-quote {
+        width: 100%;
+        padding-top: 6px;
+        border-top: 1px solid #e6e6e1;
+        justify-content: space-between;
+        font-size: 11.5px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .stock-strip {
+        padding: 9px 11px;
+      }
+
+      .stock-strip-top {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 6px;
+        font-size: 11.5px;
+      }
+
+      .stock-strip-left {
+        white-space: nowrap;
+      }
+
+      .stock-urgency {
+        font-size: 11px;
+        white-space: nowrap;
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+      }
+
+      .stock-count-pill {
+        padding: 2px 7px;
+        font-size: 10.5px;
+      }
+
+      .sub-box-top {
+        flex-wrap: nowrap;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 12px 13px;
+      }
+
+      .sub-title-row {
+        gap: 6px;
+        flex-wrap: nowrap;
+      }
+
+      .sub-box-title {
+        font-size: 15px;
+        white-space: nowrap;
+      }
+
+      .sub-save-pill {
+        font-size: 9.5px;
+        padding: 2px 6px;
+        white-space: nowrap;
+      }
+
+      .sub-per-day-line {
+        font-size: 11px;
+        margin-top: 3px;
+      }
+
+      .sub-price-col {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        text-align: right;
+        line-height: 1.1;
+        flex-shrink: 0;
+      }
+
+      .sub-price-compare {
+        font-size: 11.5px;
+        margin-right: 0;
+      }
+
+      .sub-price-current {
+        font-size: 19px;
+      }
+
+      .sub-perks {
+        font-size: 11.5px;
+        line-height: 1.25;
+        gap: 9px 8px;
+      }
+
+      .sub-perks li {
+        align-items: flex-start;
+        gap: 6px;
+      }
+
+      .sub-perk-check {
+        width: 22px;
+        height: 22px;
+        margin-top: 1px;
+        flex-shrink: 0;
+      }
+
+      .sub-details {
+        padding: 12px 13px 14px;
+      }
+
+      .welcome-gift-box {
+        margin: 2px -13px -14px;
+        padding: 11px 13px;
+        gap: 10px;
+      }
+
+      .welcome-gift-icon {
+        width: 36px;
+        height: 36px;
+        flex-shrink: 0;
+      }
+
+      .welcome-gift-name {
+        font-size: 12.5px;
+      }
+
+      .welcome-gift-desc {
+        font-size: 11px;
+        line-height: 1.3;
+      }
+
+      .delivery-strip {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+        font-size: 12px;
+      }
+
+      .delivery-strip-origin {
+        padding-left: 23px;
+        font-size: 11px;
+      }
+
+      .guarantee-strip {
+        justify-content: flex-start;
+        text-align: left;
+        gap: 9px;
+        padding: 9px 12px;
+        font-size: 12px;
+        line-height: 1.35;
+      }
+
+      .guarantee-strip span {
+        text-wrap: balance;
+      }
+
+      .guarantee-strip svg {
+        flex-shrink: 0;
+      }
+
+      .payment-icons-row {
+        display: grid;
+        grid-template-columns: repeat(4, auto);
+        justify-content: center;
+        gap: 7px;
+      }
+
+      .trust-badge-asset {
+        padding: 10px 4px 8px;
+      }
+
+      .trust-badge-asset img {
+        height: 36px;
+      }
+
+      .trust-badge-caption {
+        font-size: 9.5px;
+      }
+
+      .spec-tab-btn {
+        font-size: 12.5px;
+        padding: 9px 12px;
+      }
+
+      .spec-tab-btn.is-active {
+        padding-bottom: 10px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .sub-perks {
+        font-size: 11px;
+        gap: 8px 6px;
+      }
+    }
+
+    .sticky-atc {
+      box-shadow: 0 -4px 16px rgba(18, 18, 18, 0.06);
+      border-top-color: #e6e6e1;
+    }
   </style>
 </head>
 <body>
@@ -2638,28 +3434,25 @@
             </button>
           </div>
 
-          <!-- Right Side 3-Card Feature Rail (Mind Lab Pro Inspired) -->
+          <!-- Right Side 3-Card Feature Rail -->
           <aside class="gallery-feature-rail" aria-label="Product highlights">
             <div class="feature-rail-card">
-              <span class="feature-rail-index" aria-hidden="true">01</span>
               <div class="feature-rail-icon" aria-hidden="true">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
               </div>
               <div class="feature-rail-title">Fast-Acting</div>
               <div class="feature-rail-sub">Clean onset</div>
             </div>
             <div class="feature-rail-card">
-              <span class="feature-rail-index" aria-hidden="true">02</span>
               <div class="feature-rail-icon" aria-hidden="true">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
               </div>
               <div class="feature-rail-title">All-Natural</div>
               <div class="feature-rail-sub">10:1 extracts</div>
             </div>
             <div class="feature-rail-card">
-              <span class="feature-rail-index" aria-hidden="true">03</span>
               <div class="feature-rail-icon" aria-hidden="true">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
               </div>
               <div class="feature-rail-title">Long-Lasting</div>
               <div class="feature-rail-sub">Zero crash</div>
@@ -2692,7 +3485,7 @@
           </button>
         </div>
 
-        <!-- Clean Editorial View Supplement Facts Button -->
+        <!-- Clean Editorial View Supplement Facts Button with Joint Arrow Box -->
         <button type="button" class="supp-facts-btn" id="OpenSuppModalBtn">
           <span class="supp-btn-left">
             <span class="supp-btn-icon" aria-hidden="true">
@@ -2700,7 +3493,9 @@
             </span>
             <span class="supp-btn-title">View Supplement Facts</span>
           </span>
-          <span class="supp-btn-meta">2 caps · 30 servings &nbsp;&rarr;</span>
+          <span class="supp-btn-arrow-box" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+          </span>
         </button>
       </section>
 
@@ -2733,9 +3528,9 @@
 
         <!-- B. Product Title & Description -->
         <div>
-          <h1 class="product-title">Dose by Mindhoney® — Daily Nootropic &amp; Mushroom Complex</h1>
+          <h1 class="product-title">Dose by Mindhoney® Mushroom Nootropic</h1>
           <p class="product-desc">
-            All-natural daily cognitive support formulated with functional mushrooms, adaptogenic herbs, nootropics, and B vitamins to help fuel clean focus, calm energy, and mental clarity without the crash.
+            All-natural functional mushrooms, adaptogens, nootropics, and B vitamins for clean focus, calm energy, and clarity—without the crash.
           </p>
         </div>
 
@@ -2887,7 +3682,6 @@
                ===================================== -->
           <div style="margin-top: 16px;">
             <div class="sub-box" id="SubBox">
-              <span class="sub-box-tab">★ Most Chosen by Daily Users</span>
               <div class="sub-box-top" id="SelectSubBtn" role="button" tabindex="0" aria-pressed="true">
                 <div>
                   <div class="sub-title-row">
@@ -3114,7 +3908,7 @@
             <div class="core-ing-list">
               <div class="core-ing-row">
                 <div class="core-ing-thumb">
-                  <img src="https://mindhoney.co/cdn/shop/files/lionsmane_900x.jpg-Photoroom_1_2.png?v=1727781627" alt="Organic Functional Mushrooms">
+                  <img src="https://mindhoney.co/cdn/shop/files/Ellipse_200.png?v=1727780974" alt="Organic Functional Mushrooms">
                 </div>
                 <div class="core-ing-copy">
                   <div class="core-ing-title-line">
@@ -3127,7 +3921,7 @@
 
               <div class="core-ing-row">
                 <div class="core-ing-thumb">
-                  <img src="https://mindhoney.co/cdn/shop/files/image_101_1.png?v=1727781627" alt="Adaptogenic Herbs">
+                  <img src="https://mindhoney.co/cdn/shop/files/Ellipse_199.png?v=1727780974" alt="Adaptogenic Herbs">
                 </div>
                 <div class="core-ing-copy">
                   <div class="core-ing-title-line">
@@ -3140,7 +3934,7 @@
 
               <div class="core-ing-row">
                 <div class="core-ing-thumb">
-                  <img src="https://mindhoney.co/cdn/shop/files/Frame_48099194.png?v=1727695073" alt="Vitamin B Complex">
+                  <img src="https://mindhoney.co/cdn/shop/files/Ellipse_201.png?v=1727780974" alt="Vitamin B Complex">
                 </div>
                 <div class="core-ing-copy">
                   <div class="core-ing-title-line">
@@ -3153,7 +3947,7 @@
 
               <div class="core-ing-row">
                 <div class="core-ing-thumb">
-                  <img src="https://mindhoney.co/cdn/shop/files/image_101.png?v=1727781628" alt="Natural Nootropics">
+                  <img src="https://mindhoney.co/cdn/shop/files/Ellipse_199_1.png?v=1727780974" alt="Natural Nootropics">
                 </div>
                 <div class="core-ing-copy">
                   <div class="core-ing-title-line">
@@ -3275,12 +4069,6 @@
     </div>
   </aside>
 
-  <!-- Anchor Target for "View All Reviews" -->
-  <section class="reviews-anchor" id="reviews-section">
-    <h2>Customer Reviews (1,051)</h2>
-    <p>Full verified Yotpo reviews section connects here on the live Shopify storefront.</p>
-  </section>
-
   <!-- Editorial Print-Inspired Supplement Facts Modal (Exact Label Data, Zero Images) -->
   <div class="modal-backdrop" id="SuppFactsModal" role="dialog" aria-modal="true" aria-labelledby="SuppModalTitle">
     <div class="modal-card sf-modal-card">
@@ -3400,7 +4188,7 @@
           price: 9495,
           subPrice: 7596,
           defaultPlanId: '1074495668',
-          perDaySub: '$0.85/day'
+          perDaySub: '$0.84/day'
         },
         '42303709380788': {
           id: '42303709380788',
@@ -3644,7 +4432,7 @@
       const form = document.getElementById('AddToCartForm');
       const stickyBar = document.getElementById('StickyAtcBar');
       const stickyBtn = document.getElementById('StickyAtcBtn');
-      const mainAtcWrap = document.getElementById('MainAtcWrap');
+      const mainAtcBtn = document.getElementById('MainAtcBtn');
       let toastTimer = null;
 
       function showToast(html) {
@@ -3667,15 +4455,15 @@
       });
 
       stickyBtn.addEventListener('click', () => {
-        document.getElementById('MainAtcBtn').click();
+        mainAtcBtn.click();
       });
 
       if ('IntersectionObserver' in window) {
         new IntersectionObserver((entries) => {
           entries.forEach((entry) => {
-            stickyBar.classList.toggle('is-visible', !entry.isIntersecting && entry.boundingClientRect.top < 0);
+            stickyBar.classList.toggle('is-visible', !entry.isIntersecting);
           });
-        }, { threshold: 0 }).observe(mainAtcWrap);
+        }, { threshold: 0 }).observe(mainAtcBtn);
       }
 
       renderPricing();
